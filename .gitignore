@@ -1,0 +1,27 @@
+# Unreal Engine generated directories
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+.vs/
+
+# Generated IDE files
+*.sln
+*.slnx
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.VC.opendb
+
+# Keep local EOS / AFS credentials out of Git.
+# DefaultEngine.ini IS tracked (maps, GameInstance, NetDriver); only the credential overlays are ignored.
+Config/Windows/WindowsEngine.ini
+Config/Android/AndroidEngine.ini
+
+# Not published: maps and assets (size and third-party licences)
+Content/
+Plugins/
+*.umap
+*.uasset
